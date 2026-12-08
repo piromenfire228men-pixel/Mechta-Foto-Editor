@@ -14,8 +14,10 @@
 Представляет собой систему для ручного восстановления всех файлов программы в удобном для пользователя порядке. С её помощью можно запустить «Систему регенерации файлов». Консоль не имеет доступа к командам и файлам пользователя и операционной системы, работает только в пределах файлов программы.
 
 Mechta Foto Editor не планируется портировать на мобильные платформы, такие как телефоны и планшеты на Android или iOS.
-## Наши СоцСети:
 
+Mechta_Foto_Editor_Open.1.0.1.Test - https://github.com/piromenfire228men-pixel/Mechta-Foto-Editor/releases/tag/MechtaFotoEditor
+
+## Наши СоцСети:
 Дзен: https://dzen.ru/a/abmjdJ6FaBhi3K8L
 ВК: https://vk.com/mechtasoft
 ГитХаб: https://github.com/piromenfire228men-pixel/Mechta-Foto-Editor
