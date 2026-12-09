@@ -17,6 +17,10 @@ Mechta Foto Editor не планируется портировать на мо�
 
 Mechta_Foto_Editor_Open.1.0.1.Test - https://github.com/piromenfire228men-pixel/Mechta-Foto-Editor/releases/tag/MechtaFotoEditor
 
+Mechta_Foto_Editor_Open.1.0.1.Test WindowsFix and Linux -
+
+- https://github.com/piromenfire228men-pixel/Mechta-Foto-Editor/releases
+
 ## Наши СоцСети:
 Дзен: https://dzen.ru/a/abmjdJ6FaBhi3K8L
 ВК: https://vk.com/mechtasoft
